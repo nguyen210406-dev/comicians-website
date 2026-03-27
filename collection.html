@@ -1,0 +1,301 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Browse the Comicians comic collection. Search and filter comics by genre including fantasy, sci-fi, mystery, romance, and more.">
+  <title>Comicians | Collection</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Poppins:wght@500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+
+  <nav class="navbar" id="main-nav">
+    <div class="nav-container">
+      <a href="index.html" class="nav-logo" aria-label="Comicians Home">
+        <img src="images/logo.png" alt="Comicians logo">
+        <span>Comicians</span>
+      </a>
+      <div class="nav-links" id="nav-links">
+        <a href="index.html">Home</a>
+        <a href="about.html">About</a>
+        <a href="collection.html">Collection</a>
+        <a href="genres.html">Genres</a>
+        <a href="events.html">Events</a>
+        <a href="blog.html">Blog</a>
+        <a href="community.html">Community</a>
+        <a href="gallery.html">Gallery</a>
+        <a href="reviews.html">Reviews</a>
+        <a href="contact.html">Contact</a>
+      </div>
+      <button class="hamburger" id="hamburger" aria-label="Toggle navigation menu" aria-expanded="false">
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+    </div>
+  </nav>
+
+  <header class="page-header">
+    <div class="container">
+      <div class="breadcrumb">
+        <a href="index.html">Home</a>
+        <span>/</span>
+        <span>Collection</span>
+      </div>
+      <h1>Our <span class="text-gradient">Collection</span></h1>
+      <p>Explore our curated library of comics, manga, and graphic novels loved by the Comicians community.</p>
+    </div>
+  </header>
+
+  <main>
+
+    <section class="section" id="collection-browser">
+      <div class="container">
+
+        <div class="search-filter-bar reveal">
+          <div class="search-input-wrapper">
+            <span class="search-icon">&#128269;</span>
+            <label for="collection-search" class="sr-only">Search comics by title</label>
+            <input type="text" id="collection-search" class="form-control" placeholder="Search comics by title..." aria-label="Search comics by title">
+          </div>
+        </div>
+
+        <div class="filter-buttons reveal">
+          <button class="filter-btn active" data-genre="all">All</button>
+          <button class="filter-btn" data-genre="fantasy">Fantasy</button>
+          <button class="filter-btn" data-genre="sci-fi">Sci-Fi</button>
+          <button class="filter-btn" data-genre="mystery">Mystery</button>
+          <button class="filter-btn" data-genre="romance">Romance</button>
+          <button class="filter-btn" data-genre="horror">Horror</button>
+          <button class="filter-btn" data-genre="slice-of-life">Slice of Life</button>
+          <button class="filter-btn" data-genre="superhero">Superhero</button>
+        </div>
+
+        <div class="grid-4 reveal" id="collection-grid">
+
+          <div class="card collection-card" data-title="Moonblade Chronicles" data-genre="fantasy">
+            <img src="images/covers/one-piece.jpg" alt="One Piece manga cover from the Comicians fantasy collection" class="card-image">
+            <div class="card-body">
+              <span class="card-tag">Fantasy</span>
+              <h3>Moonblade Chronicles</h3>
+              <p>A young hero discovers an ancient sword that holds the key to saving a world of mythical beings.</p>
+              <div class="card-meta">
+                <span class="stars">&#9733;&#9733;&#9733;&#9733;&#9733;</span>
+                <span>By Erin Vale</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="card collection-card" data-title="Ink and Thunder" data-genre="mystery">
+            <img src="images/covers/naruto.jpg" alt="Naruto manga cover from the Comicians mystery collection" class="card-image">
+            <div class="card-body">
+              <span class="card-tag">Mystery</span>
+              <h3>Ink &amp; Thunder</h3>
+              <p>Detective Kai Lin unravels a web of secrets in a rain-drenched city where every shadow hides a clue.</p>
+              <div class="card-meta">
+                <span class="stars">&#9733;&#9733;&#9733;&#9733;&#9734;</span>
+                <span>By Riku Sato</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="card collection-card" data-title="Neon Panels" data-genre="sci-fi">
+            <img src="images/covers/iron-man.png" alt="Iron Man comic cover from the Comicians sci-fi collection" class="card-image">
+            <div class="card-body">
+              <span class="card-tag">Sci-Fi</span>
+              <h3>Neon Panels</h3>
+              <p>In a cyberpunk metropolis, a street artist discovers their graffiti can alter the fabric of reality.</p>
+              <div class="card-meta">
+                <span class="stars">&#9733;&#9733;&#9733;&#9733;&#9733;</span>
+                <span>By Zara Moon</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="card collection-card" data-title="Parallel Hearts" data-genre="romance">
+            <img src="images/covers/spiderman.jpg" alt="Spider-Man comic cover from the Comicians romance collection" class="card-image">
+            <div class="card-body">
+              <span class="card-tag">Romance</span>
+              <h3>Parallel Hearts</h3>
+              <p>Two artists whose lives intertwine through their shared passion for comics and self-expression.</p>
+              <div class="card-meta">
+                <span class="stars">&#9733;&#9733;&#9733;&#9733;&#9734;</span>
+                <span>By Lena Brooks</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="card collection-card" data-title="Echo City" data-genre="superhero">
+            <img src="images/covers/iron-man.png" alt="Iron Man comic cover from the Comicians superhero collection" class="card-image">
+            <div class="card-body">
+              <span class="card-tag">Superhero</span>
+              <h3>Echo City</h3>
+              <p>A retired hero is pulled back into action when a new threat emerges from the city underground.</p>
+              <div class="card-meta">
+                <span class="stars">&#9733;&#9733;&#9733;&#9733;&#9733;</span>
+                <span>By Marcus Cole</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="card collection-card" data-title="Hollow Shadows" data-genre="horror">
+            <img src="images/covers/naruto.jpg" alt="Naruto manga cover from the Comicians horror collection" class="card-image">
+            <div class="card-body">
+              <span class="card-tag">Horror</span>
+              <h3>Hollow Shadows</h3>
+              <p>A group of friends explores an abandoned manor, only to find that the house has plans of its own.</p>
+              <div class="card-meta">
+                <span class="stars">&#9733;&#9733;&#9733;&#9733;&#9734;</span>
+                <span>By Iris Noir</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="card collection-card" data-title="Sunny Days Cafe" data-genre="slice-of-life">
+            <img src="images/covers/one-piece.jpg" alt="One Piece manga cover from the Comicians slice of life collection" class="card-image">
+            <div class="card-body">
+              <span class="card-tag">Slice of Life</span>
+              <h3>Sunny Days Caf&eacute;</h3>
+              <p>Heartwarming stories unfold in a small neighbourhood cafe where every customer has a tale to tell.</p>
+              <div class="card-meta">
+                <span class="stars">&#9733;&#9733;&#9733;&#9733;&#9733;</span>
+                <span>By Hana Yoshida</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="card collection-card" data-title="Starweaver" data-genre="fantasy">
+            <img src="images/covers/spiderman.jpg" alt="Spider-Man comic cover from the Comicians fantasy collection" class="card-image">
+            <div class="card-body">
+              <span class="card-tag">Fantasy</span>
+              <h3>Starweaver</h3>
+              <p>An apprentice weaver discovers she can thread starlight into tapestries that reveal hidden truths.</p>
+              <div class="card-meta">
+                <span class="stars">&#9733;&#9733;&#9733;&#9733;&#9734;</span>
+                <span>By Clara Frost</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="card collection-card" data-title="Circuit Breakers" data-genre="sci-fi">
+            <img src="images/covers/iron-man.png" alt="Iron Man comic cover from the Comicians sci-fi collection" class="card-image">
+            <div class="card-body">
+              <span class="card-tag">Sci-Fi</span>
+              <h3>Circuit Breakers</h3>
+              <p>When AI gains sentience, a young engineer must decide whether to be its ally or its adversary.</p>
+              <div class="card-meta">
+                <span class="stars">&#9733;&#9733;&#9733;&#9733;&#9733;</span>
+                <span>By Theo Banks</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="card collection-card" data-title="Crimson Detective" data-genre="mystery">
+            <img src="images/covers/naruto.jpg" alt="Naruto manga cover from the Comicians mystery collection" class="card-image">
+            <div class="card-body">
+              <span class="card-tag">Mystery</span>
+              <h3>Crimson Detective</h3>
+              <p>A forensic artist uses her skills to reconstruct faces and solve cold cases across the country.</p>
+              <div class="card-meta">
+                <span class="stars">&#9733;&#9733;&#9733;&#9733;&#9734;</span>
+                <span>By Nora Quinn</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="card collection-card" data-title="Valor Rising" data-genre="superhero">
+            <img src="images/covers/spiderman.jpg" alt="Spider-Man comic cover from the Comicians superhero collection" class="card-image">
+            <div class="card-body">
+              <span class="card-tag">Superhero</span>
+              <h3>Valor Rising</h3>
+              <p>A shy teenager discovers extraordinary abilities and must learn what it truly means to be a hero.</p>
+              <div class="card-meta">
+                <span class="stars">&#9733;&#9733;&#9733;&#9733;&#9733;</span>
+                <span>By James Ford</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="card collection-card" data-title="Whisper Lane" data-genre="horror">
+            <img src="images/covers/one-piece.jpg" alt="One Piece manga cover from the Comicians horror collection" class="card-image">
+            <div class="card-body">
+              <span class="card-tag">Horror</span>
+              <h3>Whisper Lane</h3>
+              <p>Every house on Whisper Lane holds a dark secret, and a new resident is about to uncover them all.</p>
+              <div class="card-meta">
+                <span class="stars">&#9733;&#9733;&#9733;&#9733;&#9734;</span>
+                <span>By Diana Voss</span>
+              </div>
+            </div>
+          </div>
+
+        </div>
+
+        <div id="no-results" style="display: none; text-align: center; padding: var(--space-xl);">
+          <p style="font-size: 1.2rem; color: var(--muted);">&#128533; No comics found matching your search. Try a different title or genre.</p>
+        </div>
+
+      </div>
+    </section>
+
+  </main>
+
+  <footer class="footer" id="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <a href="index.html" class="nav-logo">
+            <img src="images/logo.png" alt="Comicians logo">
+            <span>Comicians</span>
+          </a>
+          <p>A creative community for comic lovers, artists, and visual storytellers. Connecting people through the power of illustrated stories.</p>
+          <div class="footer-social">
+            <a href="#" aria-label="Facebook">&#xf09a;</a>
+            <a href="#" aria-label="Twitter">&#xf099;</a>
+            <a href="#" aria-label="Instagram">&#xf16d;</a>
+            <a href="#" aria-label="Discord">&#xf392;</a>
+          </div>
+        </div>
+        <div>
+          <h4>Quick Links</h4>
+          <ul class="footer-links">
+            <li><a href="about.html">About Us</a></li>
+            <li><a href="collection.html">Collection</a></li>
+            <li><a href="events.html">Events</a></li>
+            <li><a href="community.html">Join Us</a></li>
+            <li><a href="contact.html">Contact</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4>Explore</h4>
+          <ul class="footer-links">
+            <li><a href="genres.html">Genres</a></li>
+            <li><a href="blog.html">Blog</a></li>
+            <li><a href="gallery.html">Gallery</a></li>
+            <li><a href="reviews.html">Reviews</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4>Opening Hours</h4>
+          <ul class="footer-hours">
+            <li>Mon - Fri: 10am - 8pm</li>
+            <li>Saturday: 11am - 6pm</li>
+            <li>Sunday: 12pm - 5pm</li>
+            <li>Online: 24/7</li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>&copy; 2026 Comicians. All rights reserved. Stories, art, and community.</p>
+      </div>
+    </div>
+  </footer>
+
+  <button class="back-to-top" id="back-to-top" aria-label="Back to top">&#8593;</button>
+
+  <script src="js/main.js"></script>
+</body>
+</html>

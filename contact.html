@@ -1,0 +1,274 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description"
+    content="Get in touch with Comicians. Contact us for membership enquiries, event information, or general questions. Opening hours and location details.">
+  <title>Comicians | Contact</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link
+    href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Poppins:wght@500;600;700;800&display=swap"
+    rel="stylesheet">
+
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+
+<body>
+
+
+  <nav class="navbar" id="main-nav">
+    <div class="nav-container">
+      <a href="index.html" class="nav-logo" aria-label="Comicians Home">
+        <img src="images/logo.png" alt="Comicians logo">
+        <span>Comicians</span>
+      </a>
+      <div class="nav-links" id="nav-links">
+        <a href="index.html">Home</a>
+        <a href="about.html">About</a>
+        <a href="collection.html">Collection</a>
+        <a href="genres.html">Genres</a>
+        <a href="events.html">Events</a>
+        <a href="blog.html">Blog</a>
+        <a href="community.html">Community</a>
+        <a href="gallery.html">Gallery</a>
+        <a href="reviews.html">Reviews</a>
+        <a href="contact.html">Contact</a>
+      </div>
+      <button class="hamburger" id="hamburger" aria-label="Toggle navigation menu" aria-expanded="false">
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+    </div>
+  </nav>
+
+
+  <header class="page-header">
+    <div class="container">
+      <div class="breadcrumb">
+        <a href="index.html">Home</a>
+        <span>/</span>
+        <span>Contact</span>
+      </div>
+      <h1>Get in <span class="text-gradient">Touch</span></h1>
+      <p>Have a question, want to join, or just want to say hello? We would love to hear from you.</p>
+    </div>
+  </header>
+
+
+  <main>
+
+
+    <section class="section" id="contact-section">
+      <div class="container">
+        <div class="contact-grid reveal">
+
+
+          <div>
+            <h2>Contact Information</h2>
+            <p style="margin-bottom: var(--space-lg);">Reach out to us through any of the channels below. We aim to
+              respond within 24 hours.</p>
+
+
+            <div class="contact-info-item">
+              <div class="contact-icon">&#9993;</div>
+              <div>
+                <h4>Email</h4>
+                <p>hello@comicians.org</p>
+              </div>
+            </div>
+
+
+            <div class="contact-info-item">
+              <div class="contact-icon">&#128222;</div>
+              <div>
+                <h4>Phone</h4>
+                <p>+44 (0) 20 7946 0958</p>
+              </div>
+            </div>
+
+
+            <div class="contact-info-item">
+              <div class="contact-icon">&#128205;</div>
+              <div>
+                <h4>Address</h4>
+                <p>42 Illustration Lane<br>Creative Quarter, London<br>EC2A 4NE, United Kingdom</p>
+              </div>
+            </div>
+
+
+            <div class="contact-info-item">
+              <div class="contact-icon">&#127760;</div>
+              <div>
+                <h4>Follow Us</h4>
+                <p>Find us on Facebook, Twitter, Instagram, and Discord.</p>
+              </div>
+            </div>
+
+
+            <h3 style="margin-top: var(--space-lg); margin-bottom: var(--space-sm);">Opening Hours</h3>
+            <table class="hours-table">
+              <tr>
+                <td>Monday - Friday</td>
+                <td>10:00 AM - 8:00 PM</td>
+              </tr>
+              <tr>
+                <td>Saturday</td>
+                <td>11:00 AM - 6:00 PM</td>
+              </tr>
+              <tr>
+                <td>Sunday</td>
+                <td>12:00 PM - 5:00 PM</td>
+              </tr>
+              <tr>
+                <td>Online Community</td>
+                <td>24/7 Access</td>
+              </tr>
+            </table>
+          </div>
+
+
+          <div>
+            <h2>Send Us a Message</h2>
+            <p style="margin-bottom: var(--space-lg);">Fill out the form below and we will get back to you as soon as
+              possible.</p>
+
+            <form id="contact-form" novalidate>
+
+              <div class="form-group">
+                <label for="name">Full Name <span style="color: var(--danger);">*</span></label>
+                <input type="text" id="name" name="name" class="form-control" placeholder="Enter your full name"
+                  required aria-required="true">
+                <p class="error-message" id="name-error">Please enter your name (at least 2 characters).</p>
+              </div>
+
+
+              <div class="form-group">
+                <label for="email">Email Address <span style="color: var(--danger);">*</span></label>
+                <input type="email" id="email" name="email" class="form-control" placeholder="Enter your email address"
+                  required aria-required="true">
+                <p class="error-message" id="email-error">Please enter a valid email address.</p>
+              </div>
+
+
+              <div class="form-group">
+                <label for="subject">Subject <span style="color: var(--danger);">*</span></label>
+                <select id="subject" name="subject" class="form-control" required aria-required="true">
+                  <option value="">Select a subject</option>
+                  <option value="membership">Membership Enquiry</option>
+                  <option value="events">Event Information</option>
+                  <option value="workshops">Workshop Registration</option>
+                  <option value="volunteer">Volunteer Application</option>
+                  <option value="submission">Comic Submission</option>
+                  <option value="general">General Question</option>
+                  <option value="feedback">Feedback</option>
+                </select>
+                <p class="error-message" id="subject-error">Please select a subject.</p>
+              </div>
+
+
+              <div class="form-group">
+                <label for="message">Message <span style="color: var(--danger);">*</span></label>
+                <textarea id="message" name="message" class="form-control" rows="6"
+                  placeholder="Tell us what is on your mind..." required aria-required="true"
+                  maxlength="500"></textarea>
+                <p class="char-counter" id="char-counter">0 / 500 characters</p>
+                <p class="error-message" id="message-error">Please enter a message (at least 10 characters).</p>
+              </div>
+
+
+              <button type="submit" class="btn btn-primary" style="width: 100%;">Send Message</button>
+            </form>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+
+    <section class="section" id="map-section" style="background: var(--surface);">
+      <div class="container">
+        <div class="section-title reveal">
+          <h2>Find Us</h2>
+          <p>Visit our community space in the heart of London's Creative Quarter.</p>
+        </div>
+        <div class="reveal"
+          style="border-radius: var(--radius-md); overflow: hidden; border: 2px solid rgba(139,92,246,0.2);">
+
+          <iframe
+            src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d2482.4319330417256!2d-0.08306098422939373!3d51.52264867963672!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x48761ca65b3d0551%3A0x4c0bdbc16b11ba9a!2sShoreditch%2C%20London!5e0!3m2!1sen!2suk!4v1680000000000!5m2!1sen!2suk"
+            width="100%" height="400" style="border:0;" allowfullscreen="" loading="lazy"
+            referrerpolicy="no-referrer-when-downgrade"
+            title="Location map of Comicians community space in Shoreditch, London">
+          </iframe>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+
+  <footer class="footer" id="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <a href="index.html" class="nav-logo">
+            <img src="images/logo.png" alt="Comicians logo">
+            <span>Comicians</span>
+          </a>
+          <p>A creative community for comic lovers, artists, and visual storytellers. Connecting people through the
+            power of illustrated stories.</p>
+          <div class="footer-social">
+            <a href="#" aria-label="Facebook">&#xf09a;</a>
+            <a href="#" aria-label="Twitter">&#xf099;</a>
+            <a href="#" aria-label="Instagram">&#xf16d;</a>
+            <a href="#" aria-label="Discord">&#xf392;</a>
+          </div>
+        </div>
+        <div>
+          <h4>Quick Links</h4>
+          <ul class="footer-links">
+            <li><a href="about.html">About Us</a></li>
+            <li><a href="collection.html">Collection</a></li>
+            <li><a href="events.html">Events</a></li>
+            <li><a href="community.html">Join Us</a></li>
+            <li><a href="contact.html">Contact</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4>Explore</h4>
+          <ul class="footer-links">
+            <li><a href="genres.html">Genres</a></li>
+            <li><a href="blog.html">Blog</a></li>
+            <li><a href="gallery.html">Gallery</a></li>
+            <li><a href="reviews.html">Reviews</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4>Opening Hours</h4>
+          <ul class="footer-hours">
+            <li>Mon - Fri: 10am - 8pm</li>
+            <li>Saturday: 11am - 6pm</li>
+            <li>Sunday: 12pm - 5pm</li>
+            <li>Online: 24/7</li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>&copy; 2026 Comicians. All rights reserved. Stories, art, and community.</p>
+      </div>
+    </div>
+  </footer>
+
+
+  <button class="back-to-top" id="back-to-top" aria-label="Back to top">&#8593;</button>
+
+
+  <script src="js/main.js"></script>
+</body>
+
+</html>

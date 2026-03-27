@@ -1,0 +1,315 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Comicians community events — workshops, meetups, reading clubs, artist showcases, and cosplay gatherings. Join the fun!">
+  <title>Comicians | Events</title>
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Poppins:wght@500;600;700;800&display=swap" rel="stylesheet">
+  <!-- Main Stylesheet -->
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+
+  <!-- ==================== SITE NAVIGATION ==================== -->
+  <nav class="navbar" id="main-nav">
+    <div class="nav-container">
+      <a href="index.html" class="nav-logo" aria-label="Comicians Home">
+        <img src="images/logo.png" alt="Comicians logo">
+        <span>Comicians</span>
+      </a>
+      <div class="nav-links" id="nav-links">
+        <a href="index.html">Home</a>
+        <a href="about.html">About</a>
+        <a href="collection.html">Collection</a>
+        <a href="genres.html">Genres</a>
+        <a href="events.html">Events</a>
+        <a href="blog.html">Blog</a>
+        <a href="community.html">Community</a>
+        <a href="gallery.html">Gallery</a>
+        <a href="reviews.html">Reviews</a>
+        <a href="contact.html">Contact</a>
+      </div>
+      <button class="hamburger" id="hamburger" aria-label="Toggle navigation menu" aria-expanded="false">
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+    </div>
+  </nav>
+
+  <!-- ==================== PAGE HEADER ==================== -->
+  <header class="page-header">
+    <div class="container">
+      <div class="breadcrumb">
+        <a href="index.html">Home</a>
+        <span>/</span>
+        <span>Events</span>
+      </div>
+      <h1>Community <span class="text-gradient">Events</span></h1>
+      <p>Join exciting workshops, meetups, and showcases with fellow comic enthusiasts.</p>
+    </div>
+  </header>
+
+  <!-- ==================== MAIN CONTENT ==================== -->
+  <main>
+
+    <!-- Next Event Countdown -->
+    <section class="section" id="next-event" style="background: var(--surface);">
+      <div class="container">
+        <div class="section-title reveal">
+          <h2>Next Event Starts In</h2>
+          <p>Comic Drawing Workshop — our most popular hands-on event for artists of all levels.</p>
+        </div>
+        <!-- Countdown timer powered by JavaScript -->
+        <div class="countdown reveal" id="event-countdown">
+          <div class="countdown-item">
+            <div class="countdown-number" id="countdown-days">00</div>
+            <div class="countdown-label">Days</div>
+          </div>
+          <div class="countdown-item">
+            <div class="countdown-number" id="countdown-hours">00</div>
+            <div class="countdown-label">Hours</div>
+          </div>
+          <div class="countdown-item">
+            <div class="countdown-number" id="countdown-minutes">00</div>
+            <div class="countdown-label">Minutes</div>
+          </div>
+          <div class="countdown-item">
+            <div class="countdown-number" id="countdown-seconds">00</div>
+            <div class="countdown-label">Seconds</div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Upcoming Events Section -->
+    <section class="section" id="upcoming-events">
+      <div class="container">
+        <div class="section-title reveal">
+          <h2>Upcoming Events</h2>
+          <p>Mark your calendar for these exciting community events happening soon.</p>
+        </div>
+        <div class="grid-2 reveal">
+
+          <!-- Event 1 -->
+          <div class="card">
+            <div class="card-body">
+              <span class="card-tag">Workshop</span>
+              <h3>Comic Drawing Workshop</h3>
+              <p>Learn character design fundamentals and comic panelling techniques from professional illustrators. Suitable for beginners and intermediate artists. Materials provided.</p>
+              <div class="card-meta">
+                <span>&#128197; April 12, 2026</span>
+                <span>&#128336; 7:00 PM - 9:00 PM</span>
+              </div>
+              <div class="card-meta">
+                <span>&#128205; Community Hall, Room 204</span>
+                <span>&#127915; 30 spots available</span>
+              </div>
+              <a href="contact.html" class="btn btn-primary btn-sm" style="margin-top: var(--space-sm);">Register Now</a>
+            </div>
+          </div>
+
+          <!-- Event 2 -->
+          <div class="card">
+            <div class="card-body">
+              <span class="card-tag">Discussion</span>
+              <h3>Manga Discussion Night</h3>
+              <p>Join fellow manga enthusiasts for lively discussion about the latest chapters, classic series, and hidden gems. This month we are covering the top 10 shonen manga of the decade.</p>
+              <div class="card-meta">
+                <span>&#128197; April 18, 2026</span>
+                <span>&#128336; 6:30 PM - 8:30 PM</span>
+              </div>
+              <div class="card-meta">
+                <span>&#128205; Online (Discord)</span>
+                <span>&#127915; Open to all members</span>
+              </div>
+              <a href="contact.html" class="btn btn-primary btn-sm" style="margin-top: var(--space-sm);">Join Event</a>
+            </div>
+          </div>
+
+          <!-- Event 3 -->
+          <div class="card">
+            <div class="card-body">
+              <span class="card-tag">Showcase</span>
+              <h3>Local Artist Showcase</h3>
+              <p>Discover incredible talent from our community as local artists and comic creators share their original works. Vote for your favourite piece and meet the artists behind the art.</p>
+              <div class="card-meta">
+                <span>&#128197; April 25, 2026</span>
+                <span>&#128336; 5:00 PM - 8:00 PM</span>
+              </div>
+              <div class="card-meta">
+                <span>&#128205; Main Gallery Space</span>
+                <span>&#127915; Free entry</span>
+              </div>
+              <a href="contact.html" class="btn btn-primary btn-sm" style="margin-top: var(--space-sm);">Learn More</a>
+            </div>
+          </div>
+
+          <!-- Event 4 -->
+          <div class="card">
+            <div class="card-body">
+              <span class="card-tag">Meetup</span>
+              <h3>Cosplay &amp; Comics Meetup</h3>
+              <p>Dress as your favourite comic character and meet fellow fans. Photo opportunities, trivia games, and prizes for the best costumes. Family friendly event.</p>
+              <div class="card-meta">
+                <span>&#128197; May 3, 2026</span>
+                <span>&#128336; 2:00 PM - 6:00 PM</span>
+              </div>
+              <div class="card-meta">
+                <span>&#128205; Central Park Pavilion</span>
+                <span>&#127915; 100 spots available</span>
+              </div>
+              <a href="contact.html" class="btn btn-primary btn-sm" style="margin-top: var(--space-sm);">Register Now</a>
+            </div>
+          </div>
+
+          <!-- Event 5 -->
+          <div class="card">
+            <div class="card-body">
+              <span class="card-tag">Seminar</span>
+              <h3>Graphic Storytelling Seminar</h3>
+              <p>Industry professionals discuss the craft of visual narrative, from scripting to layout to published work. A must-attend for aspiring comic creators.</p>
+              <div class="card-meta">
+                <span>&#128197; May 10, 2026</span>
+                <span>&#128336; 4:00 PM - 6:00 PM</span>
+              </div>
+              <div class="card-meta">
+                <span>&#128205; Online (Zoom)</span>
+                <span>&#127915; 50 spots available</span>
+              </div>
+              <a href="contact.html" class="btn btn-primary btn-sm" style="margin-top: var(--space-sm);">Register Now</a>
+            </div>
+          </div>
+
+          <!-- Event 6 -->
+          <div class="card">
+            <div class="card-body">
+              <span class="card-tag">Reading Club</span>
+              <h3>Youth Reading Club</h3>
+              <p>A safe and fun space for young readers aged 8-16 to explore age-appropriate comics, discuss their favourite characters, and even create their own short comics.</p>
+              <div class="card-meta">
+                <span>&#128197; Every Saturday</span>
+                <span>&#128336; 10:00 AM - 12:00 PM</span>
+              </div>
+              <div class="card-meta">
+                <span>&#128205; Community Library</span>
+                <span>&#127915; 20 spots per session</span>
+              </div>
+              <a href="contact.html" class="btn btn-primary btn-sm" style="margin-top: var(--space-sm);">Enrol Now</a>
+            </div>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- Past Events Section -->
+    <section class="section" id="past-events" style="background: var(--surface);">
+      <div class="container">
+        <div class="section-title reveal">
+          <h2>Past Events</h2>
+          <p>A look back at some of our recent community gatherings and achievements.</p>
+        </div>
+        <div class="grid-3 reveal">
+          <div class="card">
+            <div class="card-body">
+              <span class="card-tag" style="background: rgba(250,204,21,0.15); color: var(--accent);">Completed</span>
+              <h3>Winter Comic Fair 2025</h3>
+              <p>Over 200 attendees came together for our biggest comic fair of the year featuring guest artists, panel discussions, and a massive comic swap event.</p>
+              <div class="card-meta">
+                <span>&#128197; December 14, 2025</span>
+                <span>&#128101; 200+ attendees</span>
+              </div>
+            </div>
+          </div>
+          <div class="card">
+            <div class="card-body">
+              <span class="card-tag" style="background: rgba(250,204,21,0.15); color: var(--accent);">Completed</span>
+              <h3>Illustration Masterclass</h3>
+              <p>Award-winning illustrator Maya Torres led an intensive masterclass on digital illustration techniques for comic art.</p>
+              <div class="card-meta">
+                <span>&#128197; February 8, 2026</span>
+                <span>&#128101; 45 attendees</span>
+              </div>
+            </div>
+          </div>
+          <div class="card">
+            <div class="card-body">
+              <span class="card-tag" style="background: rgba(250,204,21,0.15); color: var(--accent);">Completed</span>
+              <h3>Comic Book Swap Meet</h3>
+              <p>Members traded comics, manga, and graphic novels in our popular swap meet. Over 500 titles changed hands.</p>
+              <div class="card-meta">
+                <span>&#128197; March 1, 2026</span>
+                <span>&#128101; 75 attendees</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- ==================== SITE FOOTER ==================== -->
+  <footer class="footer" id="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <a href="index.html" class="nav-logo">
+            <img src="images/logo.png" alt="Comicians logo">
+            <span>Comicians</span>
+          </a>
+          <p>A creative community for comic lovers, artists, and visual storytellers. Connecting people through the power of illustrated stories.</p>
+          <div class="footer-social">
+            <a href="#" aria-label="Facebook">&#xf09a;</a>
+            <a href="#" aria-label="Twitter">&#xf099;</a>
+            <a href="#" aria-label="Instagram">&#xf16d;</a>
+            <a href="#" aria-label="Discord">&#xf392;</a>
+          </div>
+        </div>
+        <div>
+          <h4>Quick Links</h4>
+          <ul class="footer-links">
+            <li><a href="about.html">About Us</a></li>
+            <li><a href="collection.html">Collection</a></li>
+            <li><a href="events.html">Events</a></li>
+            <li><a href="community.html">Join Us</a></li>
+            <li><a href="contact.html">Contact</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4>Explore</h4>
+          <ul class="footer-links">
+            <li><a href="genres.html">Genres</a></li>
+            <li><a href="blog.html">Blog</a></li>
+            <li><a href="gallery.html">Gallery</a></li>
+            <li><a href="reviews.html">Reviews</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4>Opening Hours</h4>
+          <ul class="footer-hours">
+            <li>Mon - Fri: 10am - 8pm</li>
+            <li>Saturday: 11am - 6pm</li>
+            <li>Sunday: 12pm - 5pm</li>
+            <li>Online: 24/7</li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>&copy; 2026 Comicians. All rights reserved. Stories, art, and community.</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Back to Top Button -->
+  <button class="back-to-top" id="back-to-top" aria-label="Back to top">&#8593;</button>
+
+  <!-- Main JavaScript -->
+  <script src="js/main.js"></script>
+</body>
+</html>

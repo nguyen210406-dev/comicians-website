@@ -1,0 +1,209 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Comicians gallery — fan art, event photos, workshop snapshots, and community moments from our comic-loving community.">
+  <title>Comicians | Gallery</title>
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Poppins:wght@500;600;700;800&display=swap" rel="stylesheet">
+  <!-- Main Stylesheet -->
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+
+  <!-- ==================== SITE NAVIGATION ==================== -->
+  <nav class="navbar" id="main-nav">
+    <div class="nav-container">
+      <a href="index.html" class="nav-logo" aria-label="Comicians Home">
+        <img src="images/logo.png" alt="Comicians logo">
+        <span>Comicians</span>
+      </a>
+      <div class="nav-links" id="nav-links">
+        <a href="index.html">Home</a>
+        <a href="about.html">About</a>
+        <a href="collection.html">Collection</a>
+        <a href="genres.html">Genres</a>
+        <a href="events.html">Events</a>
+        <a href="blog.html">Blog</a>
+        <a href="community.html">Community</a>
+        <a href="gallery.html">Gallery</a>
+        <a href="reviews.html">Reviews</a>
+        <a href="contact.html">Contact</a>
+      </div>
+      <button class="hamburger" id="hamburger" aria-label="Toggle navigation menu" aria-expanded="false">
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+    </div>
+  </nav>
+
+  <!-- ==================== PAGE HEADER ==================== -->
+  <header class="page-header">
+    <div class="container">
+      <div class="breadcrumb">
+        <a href="index.html">Home</a>
+        <span>/</span>
+        <span>Gallery</span>
+      </div>
+      <h1>Community <span class="text-gradient">Gallery</span></h1>
+      <p>Explore fan art, event photos, and creative works from the Comicians community. Click any image to view it full size.</p>
+    </div>
+  </header>
+
+  <!-- ==================== MAIN CONTENT ==================== -->
+  <main>
+
+    <!-- Gallery Section -->
+    <section class="section" id="gallery-section">
+      <div class="container">
+
+        <!-- Gallery Grid -->
+        <div class="gallery-grid reveal">
+
+          <!-- Gallery Item 1 -->
+          <div class="gallery-item" tabindex="0" role="button" aria-label="View full size: Fantasy hero illustration by community artist">
+            <img src="images/covers/fantasy-cover.png" alt="Fantasy hero illustration showing a warrior with a glowing sword in a mystical setting">
+            <div class="gallery-overlay">
+              <p>Fantasy Hero — Community Art</p>
+            </div>
+          </div>
+
+          <!-- Gallery Item 2 -->
+          <div class="gallery-item" tabindex="0" role="button" aria-label="View full size: Mystery detective noir artwork">
+            <img src="images/covers/mystery-cover.png" alt="Noir detective standing in a rain-soaked alley with dramatic shadows">
+            <div class="gallery-overlay">
+              <p>Noir Detective — Fan Art</p>
+            </div>
+          </div>
+
+          <!-- Gallery Item 3 -->
+          <div class="gallery-item" tabindex="0" role="button" aria-label="View full size: Comic workshop event photo">
+            <img src="images/hero-bg.png" alt="Members gathered at a comic drawing workshop working on their illustrations">
+            <div class="gallery-overlay">
+              <p>Drawing Workshop — Event</p>
+            </div>
+          </div>
+
+          <!-- Gallery Item 4 -->
+          <div class="gallery-item" tabindex="0" role="button" aria-label="View full size: Magical library scene artwork">
+            <img src="images/covers/fantasy-cover.png" alt="Magical library scene with floating books and cosmic purple lighting">
+            <div class="gallery-overlay">
+              <p>Magical Library — Digital Art</p>
+            </div>
+          </div>
+
+          <!-- Gallery Item 5 -->
+          <div class="gallery-item" tabindex="0" role="button" aria-label="View full size: Community reading club meetup photo">
+            <img src="images/covers/mystery-cover.png" alt="Members at a reading club session discussing their favourite comics together">
+            <div class="gallery-overlay">
+              <p>Reading Club — Community</p>
+            </div>
+          </div>
+
+          <!-- Gallery Item 6 -->
+          <div class="gallery-item" tabindex="0" role="button" aria-label="View full size: Cosplay meetup photo">
+            <img src="images/hero-bg.png" alt="Cosplay meetup with members dressed as their favourite comic characters">
+            <div class="gallery-overlay">
+              <p>Cosplay Meetup — Event</p>
+            </div>
+          </div>
+
+          <!-- Gallery Item 7 -->
+          <div class="gallery-item" tabindex="0" role="button" aria-label="View full size: Artist showcase exhibition">
+            <img src="images/covers/fantasy-cover.png" alt="Local artist showcase with original comic artwork displayed on walls">
+            <div class="gallery-overlay">
+              <p>Artist Showcase — Exhibition</p>
+            </div>
+          </div>
+
+          <!-- Gallery Item 8 -->
+          <div class="gallery-item" tabindex="0" role="button" aria-label="View full size: Manga discussion night photo">
+            <img src="images/covers/mystery-cover.png" alt="Members at manga discussion night sharing their favourite volumes">
+            <div class="gallery-overlay">
+              <p>Manga Night — Community</p>
+            </div>
+          </div>
+
+          <!-- Gallery Item 9 -->
+          <div class="gallery-item" tabindex="0" role="button" aria-label="View full size: Youth reading club photo">
+            <img src="images/hero-bg.png" alt="Young readers at the Saturday youth reading club enjoying comics together">
+            <div class="gallery-overlay">
+              <p>Youth Club — Community</p>
+            </div>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- ==================== LIGHTBOX MODAL ==================== -->
+  <div class="lightbox" id="lightbox" role="dialog" aria-label="Image lightbox viewer">
+    <button class="lightbox-close" id="lightbox-close" aria-label="Close lightbox">&times;</button>
+    <img src="" alt="Full size gallery image" id="lightbox-img">
+  </div>
+
+  <!-- ==================== SITE FOOTER ==================== -->
+  <footer class="footer" id="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <a href="index.html" class="nav-logo">
+            <img src="images/logo.png" alt="Comicians logo">
+            <span>Comicians</span>
+          </a>
+          <p>A creative community for comic lovers, artists, and visual storytellers. Connecting people through the power of illustrated stories.</p>
+          <div class="footer-social">
+            <a href="#" aria-label="Facebook">&#xf09a;</a>
+            <a href="#" aria-label="Twitter">&#xf099;</a>
+            <a href="#" aria-label="Instagram">&#xf16d;</a>
+            <a href="#" aria-label="Discord">&#xf392;</a>
+          </div>
+        </div>
+        <div>
+          <h4>Quick Links</h4>
+          <ul class="footer-links">
+            <li><a href="about.html">About Us</a></li>
+            <li><a href="collection.html">Collection</a></li>
+            <li><a href="events.html">Events</a></li>
+            <li><a href="community.html">Join Us</a></li>
+            <li><a href="contact.html">Contact</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4>Explore</h4>
+          <ul class="footer-links">
+            <li><a href="genres.html">Genres</a></li>
+            <li><a href="blog.html">Blog</a></li>
+            <li><a href="gallery.html">Gallery</a></li>
+            <li><a href="reviews.html">Reviews</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4>Opening Hours</h4>
+          <ul class="footer-hours">
+            <li>Mon - Fri: 10am - 8pm</li>
+            <li>Saturday: 11am - 6pm</li>
+            <li>Sunday: 12pm - 5pm</li>
+            <li>Online: 24/7</li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>&copy; 2026 Comicians. All rights reserved. Stories, art, and community.</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Back to Top Button -->
+  <button class="back-to-top" id="back-to-top" aria-label="Back to top">&#8593;</button>
+
+  <!-- Main JavaScript -->
+  <script src="js/main.js"></script>
+</body>
+</html>
